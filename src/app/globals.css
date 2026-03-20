@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-med-primary: #00c9a7;
+  --color-med-secondary: #0078d4;
+  --color-med-teal: #00d4e8;
+  --color-med-dark: #121826;
+  --color-med-gray: #f5f7fa;
+  --color-med-border: #e2e8f0;
+}
+
+@layer base {
+  body {
+    background-color: #ffffff;
+    color: #334155;
+    font-family: inherit;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
